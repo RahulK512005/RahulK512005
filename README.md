@@ -91,12 +91,12 @@ mission:    "Build AI-powered products that solve real-world problems
   <td><code>Next.js</code> <code>TS</code> <code>PostgreSQL</code></td>
 </tr>
 <tr>
-  <td>🔗 <a href="https://github.com/RahulK512005/ResumeATS"><b>Project Two</b></a></td>
+  <td>🔗 <a href="https://github.com/RahulK512005/ResumeATS"><b>Resume ATS</b></a></td>
   <td>AI Resume Analyzer for ATS optimization, keyword matching, resume scoring, and personalized career insights.</td>
   <td><code>HTML</code> <code>CSS</code> <code>JavaScript</code></td>
 </tr>
 <tr>
-  <td>🔗 <a href="https://github.com/RahulK512005/persona-agent"><b>Project Three</b></a></td>
+  <td>🔗 <a href="https://github.com/RahulK512005/persona-agent"><b>Persona Agent</b></a></td>
   <td>A customizable AI agent that adapts its responses based on user-defined personalities and preferences.</td>
   <td><code>Python</code></td>
 </tr>
