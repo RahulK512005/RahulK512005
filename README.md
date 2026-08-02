@@ -36,7 +36,7 @@ mission:    "Build AI-powered products that solve real-world problems
 ```
 
 - 🔭 Currently building **Developing the startup website**
-- 🌱 Deep-diving into **Agentic AI**, **LangGraph**, and **distributed systems**
+- 🌱 Deep-diving into **Agentic AI**, **LangChain**, and **distributed systems**
 - ⚡ Passionate about **system design**, **cloud infrastructure**, and shipping products that matter
 - 🎯 Interests: `AI` `ML` `Agentic AI` `Full Stack Dev` `Backend Engineering` `System Design` `Cloud` `Open Source`
 
