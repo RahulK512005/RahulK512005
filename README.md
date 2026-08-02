@@ -1,6 +1,6 @@
 <!-- ============================================================ -->
 <!--  RAHUL K — GITHUB PROFILE README                              -->
-<!--  Replace ALL placeholders marked with <!-- REPLACE --> below -->
+<!--  Replace ALL placeholders marked with                         -->
 <!-- ============================================================ -->
 
 <div align="center">
@@ -35,7 +35,7 @@ mission:    "Build AI-powered products that solve real-world problems
              and create meaningful impact through technology."
 ```
 
-- 🔭 Currently building **Punarva** — an AI-powered B2B plastic recycling marketplace
+- 🔭 Currently building **Developing the startup website**
 - 🌱 Deep-diving into **Agentic AI**, **LangGraph**, and **distributed systems**
 - ⚡ Passionate about **system design**, **cloud infrastructure**, and shipping products that matter
 - 🎯 Interests: `AI` `ML` `Agentic AI` `Full Stack Dev` `Backend Engineering` `System Design` `Cloud` `Open Source`
